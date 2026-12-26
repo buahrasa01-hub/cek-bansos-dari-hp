@@ -5,7 +5,7 @@ Harapan (PKH) dan Bantuan Pangan Non Tunai (BPNT / Program Sembako)
 langsung dari HP, lewat jalur resmi Kementerian Sosial Republik Indonesia
 (Kemensos). Gratis, tanpa calo, tanpa antre.
 
-**Video tutorial:** (menyusul)
+**Video tutorial:** https://youtu.be/vMUdthRvMvE
 
 ## Cara tercepat: situs resmi, tanpa akun
 
